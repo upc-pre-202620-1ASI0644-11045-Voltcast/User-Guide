@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guía de usuario · VoltCast</title>
+  <meta name="description" content="Guía de usuario de VoltCast, la aplicación móvil para pronosticar el voltaje de las celdas electrolíticas.">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="hero">
+    <p class="brand"><a href="../">VoltCast</a></p>
+    <h1>Guía de usuario</h1>
+    <p class="lead">Cómo usar la aplicación para consultar el pronóstico de voltaje de cada celda, recibir alertas antes de una sobrecarga y mantener al día las celdas, sus ánodos y cátodos.</p>
+    <div class="actions">
+      <button class="btn" type="button" onclick="window.print()">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>
+        Imprimir o guardar en PDF
+      </button>
+      <a href="../privacy.html">Política de privacidad</a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc" aria-label="Índice">
+      <h2>Índice</h2>
+      <ol>
+        <li><a href="#antes">Antes de empezar</a></li>
+        <li><a href="#acceso">Acceso a la aplicación</a></li>
+        <li><a href="#pronosticos">Pronósticos de voltaje</a></li>
+        <li><a href="#celdas">Celdas, ánodos y cátodos</a></li>
+        <li><a href="#archivos">Archivos históricos</a></li>
+        <li><a href="#alertas">Alertas y notificaciones</a></li>
+        <li><a href="#supervisor">Funciones del Supervisor</a></li>
+        <li><a href="#problemas">Problemas frecuentes</a></li>
+      </ol>
+    </nav>
+
+    <main id="contenido">
+      <section id="antes" aria-labelledby="h-antes">
+        <h2 id="h-antes">Antes de empezar</h2>
+        <p>VoltCast pronostica el voltaje de cada celda electrolítica de la planta y avisa cuando un valor pronosticado supera el límite permitido, para que puedas revisar la celda con anticipación.</p>
+        <h3>Qué necesitas</h3>
+        <ul>
+          <li>Un teléfono con <strong>Android 11 o superior</strong>.</li>
+          <li>La invitación para instalar la aplicación, que el equipo de VoltCast envía a tu correo mediante Firebase App Distribution.</li>
+          <li>Conexión a internet. Sin conexión puedes revisar los pronósticos que ya consultaste, pero no cargar archivos ni guardar cambios.</li>
+        </ul>
+        <h3>Perfiles de usuario</h3>
+        <ul>
+          <li><strong>Ingeniero de Planta:</strong> consulta los pronósticos, carga los archivos con registros de voltaje y administra las celdas y sus componentes.</li>
+          <li><strong>Supervisor:</strong> puede hacer todo lo anterior y, además, aprueba las solicitudes de acceso, administra las cuentas, define el límite de voltaje y conecta Google Drive.</li>
+        </ul>
+        <h3>Cómo moverse por la aplicación</h3>
+        <p>La barra inferior lleva a <span class="ui">Inicio</span> (celdas), <span class="ui">Pronósticos</span>, <span class="ui">Inventario</span> (ánodos y cátodos) y, para el Supervisor, <span class="ui">Usuarios</span>. Arriba a la derecha, el engranaje abre el <span class="ui">Centro de control</span> y el ícono de salida cierra la sesión.</p>
+      </section>
+
+      <section id="acceso" aria-labelledby="h-acceso">
+        <h2 id="h-acceso">Acceso a la aplicación</h2>
+        <h3>Solicitar una cuenta</h3>
+        <ol class="steps">
+          <li>En la pantalla de inicio de sesión, toca <span class="ui">Solicítala aquí</span>.</li>
+          <li>Escribe tu nombre completo, tu correo y una contraseña de al menos 8 caracteres con una mayúscula, una minúscula, un número y un carácter especial.</li>
+          <li>Repite la contraseña y toca <span class="ui">Solicitar cuenta</span>.</li>
+        </ol>
+        <p>Tu solicitud queda pendiente hasta que el Supervisor la apruebe. Recibirás un aviso cuando sea aceptada o rechazada.</p>
+        <h3>Iniciar sesión</h3>
+        <ol class="steps">
+          <li>Escribe tu correo y tu contraseña.</li>
+          <li>Toca <span class="ui">Iniciar sesión</span>. La aplicación abre la pantalla que corresponde a tu perfil.</li>
+        </ol>
+        <h3>Recuperar la contraseña</h3>
+        <ol class="steps">
+          <li>Toca <span class="ui">¿Olvidaste tu contraseña?</span>, escribe tu correo y toca <span class="ui">Enviar código</span>.</li>
+          <li>Ingresa el código de 6 dígitos que llega a tu correo y toca <span class="ui">Verificar código</span>. El código vence a los 15 minutos; si no llega, revisa la carpeta de spam o usa <span class="ui">Reenviar código</span> cuando termine la cuenta regresiva.</li>
+          <li>Escribe y confirma la nueva contraseña y toca <span class="ui">Cambiar contraseña</span>.</li>
+          <li>Toca <span class="ui">Volver al inicio de sesión</span> e ingresa con la nueva contraseña. Recibirás un correo que confirma el cambio.</li>
+        </ol>
+        <div class="shots">
+          <figure><img src="img/f13_1.png" alt="Pantalla de inicio de sesión con los campos de correo y contraseña" loading="lazy" width="540" height="1199"><figcaption>Inicio de sesión</figcaption></figure>
+          <figure><img src="img/f13_2.png" alt="Formulario para solicitar una cuenta" loading="lazy" width="540" height="1199"><figcaption>Solicitar cuenta</figcaption></figure>
+          <figure><img src="img/f13_3.png" alt="Pantalla para recuperar la contraseña con el campo de correo" loading="lazy" width="540" height="1199"><figcaption>Recuperar contraseña</figcaption></figure>
+          <figure><img src="img/f13_4.png" alt="Pantalla para ingresar el código de verificación de 6 dígitos" loading="lazy" width="540" height="1199"><figcaption>Código de verificación</figcaption></figure>
+          <figure><img src="img/f13_5.png" alt="Pantalla para definir la nueva contraseña" loading="lazy" width="540" height="1199"><figcaption>Nueva contraseña</figcaption></figure>
+          <figure><img src="img/f13_6.png" alt="Confirmación de contraseña actualizada" loading="lazy" width="540" height="1199"><figcaption>Contraseña actualizada</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="pronosticos" aria-labelledby="h-pron">
+        <h2 id="h-pron">Pronósticos de voltaje</h2>
+        <h3>Revisar el voltaje de un día</h3>
+        <ol class="steps">
+          <li>Abre <span class="ui">Pronósticos</span> en la barra inferior. Verás el voltaje estimado de cada celda, agrupado por sección, y cuántas celdas superan el límite.</li>
+          <li>Elige el día con <span class="ui">Mañana</span>, <span class="ui">En 2 días</span> o <span class="ui">Elegir fecha</span>.</li>
+          <li>Para ubicar una celda, escríbela en el buscador (por ejemplo, A1). Activa <span class="ui">Solo alertas</span> para ver solo las celdas que superan el límite, que aparecen en rojo con la marca <span class="ui">Supera</span>.</li>
+        </ol>
+        <h3>Ver el pronóstico de una celda</h3>
+        <p>Toca una celda para ver su pronóstico a 180 días: el gráfico con la línea del límite, los voltajes máximo y mínimo, cuántos días superan el límite y en qué fechas. Con <span class="ui">Descargar</span> guardas el resultado.</p>
+        <h3>Comprobar la precisión del modelo</h3>
+        <p>En el <span class="ui">Centro de control</span>, abre <span class="ui">Precisión del modelo</span>. La pantalla compara el pronóstico con lo medido en los últimos 60 días, que el modelo no usó para entrenar, y muestra el error promedio. Toca un día del gráfico para ver el error de cada celda en esa fecha.</p>
+        <div class="note"><strong>Sin conexión:</strong> puedes revisar los pronósticos que ya consultaste. Si eliges una fecha que nunca abriste, la aplicación te avisará que no hay pronósticos disponibles sin conexión.</div>
+        <div class="shots">
+          <figure><img src="img/f16_1.png" alt="Pantalla de pronósticos con el voltaje estimado de cuatro celdas; la celda A2 aparece en rojo porque supera el límite" loading="lazy" width="540" height="1199"><figcaption>Pronósticos del día</figcaption></figure>
+          <figure><img src="img/f16_2.png" alt="Pronóstico a 180 días de la celda A2 con la línea del límite" loading="lazy" width="540" height="1199"><figcaption>Pronóstico de una celda</figcaption></figure>
+          <figure><img src="img/f16_3.png" alt="Pantalla de precisión del modelo con el error medio por día" loading="lazy" width="540" height="1199"><figcaption>Precisión del modelo</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="celdas" aria-labelledby="h-celdas">
+        <h2 id="h-celdas">Celdas, ánodos y cátodos</h2>
+        <h3>Registrar y editar celdas</h3>
+        <ol class="steps">
+          <li>En <span class="ui">Inicio</span> verás las celdas por sección, con su estado y el ánodo y cátodo asignados.</li>
+          <li>Toca <span class="ui">Nueva</span> para registrar una celda y completa los datos obligatorios.</li>
+          <li>En cada celda, usa el lápiz para editarla o el botón rojo para deshabilitarla.</li>
+        </ol>
+        <div class="note"><strong>Importante:</strong> una celda con ánodo o cátodo asignado no se puede deshabilitar directamente. Elige la opción de liberar sus componentes; quedarán libres en el inventario y la celda se deshabilitará.</div>
+        <h3>Administrar el inventario</h3>
+        <ol class="steps">
+          <li>Abre <span class="ui">Inventario</span> y toca <span class="ui">Nuevo</span> para registrar un ánodo o un cátodo.</li>
+          <li>Filtra por <span class="ui">Libres</span>, <span class="ui">Deshabilitados</span>, <span class="ui">Ánodos</span> o <span class="ui">Cátodos</span>.</li>
+          <li>Edita un componente con el lápiz o elimínalo con el ícono rojo. Un componente asignado a una celda no se puede deshabilitar. Para recuperar uno deshabilitado, toca <span class="ui">Reactivar</span>.</li>
+        </ol>
+        <h3>Intercambiar componentes entre celdas</h3>
+        <ol class="steps">
+          <li>En <span class="ui">Inicio</span>, toca <span class="ui">Intercambiar componentes</span>.</li>
+          <li>Elige la primera y la segunda celda, y si quieres intercambiar el <span class="ui">Ánodo</span> o el <span class="ui">Cátodo</span>.</li>
+          <li>Toca <span class="ui">Intercambiar</span> y luego <span class="ui">Guardar cambios</span>.</li>
+        </ol>
+        <h3>Generar el código de barras</h3>
+        <ol class="steps">
+          <li>En una celda, toca el ícono de código de barras o abre <span class="ui">Código de barras</span> y elige la celda.</li>
+          <li>Revisa la vista previa con el ánodo y el cátodo asignados.</li>
+          <li>Toca <span class="ui">Descargar PNG</span> para guardarlo e imprimirlo.</li>
+        </ol>
+        <p>Solo se puede generar el código de una celda que tiene un ánodo y un cátodo asignados.</p>
+        <div class="shots">
+          <figure><img src="img/f14_1.png" alt="Pantalla de inicio con la lista de celdas, su estado y componentes" loading="lazy" width="540" height="1199"><figcaption>Celdas</figcaption></figure>
+          <figure><img src="img/f14_2.png" alt="Inventario de ánodos y cátodos con filtros por estado" loading="lazy" width="540" height="1199"><figcaption>Inventario</figcaption></figure>
+          <figure><img src="img/f14_3.png" alt="Pantalla para intercambiar componentes entre dos celdas" loading="lazy" width="540" height="1199"><figcaption>Intercambiar componentes</figcaption></figure>
+          <figure><img src="img/f14_4.png" alt="Vista previa del código de barras de la celda A1 con el botón Descargar PNG" loading="lazy" width="540" height="1199"><figcaption>Código de barras</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="archivos" aria-labelledby="h-archivos">
+        <h2 id="h-archivos">Archivos históricos</h2>
+        <p>Los archivos con registros de voltaje son los datos con los que el modelo aprende y se actualiza.</p>
+        <ol class="steps">
+          <li>Abre el <span class="ui">Centro de control</span> con el engranaje y entra a <span class="ui">Archivos históricos</span>.</li>
+          <li>Toca <span class="ui">Subir Excel</span> y elige un archivo .xlsx, .xls o .csv con la fecha, la celda y el voltaje.</li>
+          <li>Cuando el archivo aparezca como <span class="ui">Listo</span>, toca <span class="ui">Ver detalle</span>. Verás las secciones y celdas identificadas, el periodo que cubre y el resumen de limpieza: registros leídos, ordenados, duplicados eliminados y descartados.</li>
+        </ol>
+        <p>Si el archivo aparece <span class="ui">Con error</span>, el detalle indica la causa. Corrige el archivo y vuelve a subirlo.</p>
+        <div class="shots">
+          <figure><img src="img/f17_1.png" alt="Centro de control con las opciones Archivos históricos, Precisión del modelo, Google Drive y Límite de voltaje" loading="lazy" width="540" height="1199"><figcaption>Centro de control</figcaption></figure>
+          <figure><img src="img/f17_2.png" alt="Lista de archivos históricos con el botón Subir Excel" loading="lazy" width="540" height="1199"><figcaption>Archivos históricos</figcaption></figure>
+          <figure><img src="img/f17_3.png" alt="Detalle de un archivo con el resumen de limpieza" loading="lazy" width="540" height="1199"><figcaption>Detalle del archivo</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="alertas" aria-labelledby="h-alertas">
+        <h2 id="h-alertas">Alertas y notificaciones</h2>
+        <p>VoltCast te avisa con notificaciones del teléfono, incluso si la aplicación está cerrada:</p>
+        <ul>
+          <li><strong>Voltaje excesivo pronosticado:</strong> llegaron nuevos pronósticos con celdas que superan el límite.</li>
+          <li><strong>Voltaje excesivo en 2 días</strong> y <strong>voltaje excesivo próximo:</strong> recordatorios antes de la fecha crítica, con la celda y la fecha.</li>
+          <li><strong>Nueva solicitud de registro</strong> (solo Supervisor): alguien pidió acceso a la aplicación.</li>
+        </ul>
+        <p>Toca la notificación para abrir el pronóstico de la celda. Por correo electrónico recibirás el aviso de cambio de contraseña y el resultado de tu solicitud de cuenta.</p>
+        <div class="note"><strong>Activa las notificaciones:</strong> si no las recibes, revisa en los ajustes de Android que VoltCast tenga permiso para enviar notificaciones.</div>
+        <div class="shots">
+          <figure><img src="img/f18_1.png" alt="Notificaciones de VoltCast agrupadas en el panel de Android" loading="lazy" width="540" height="1200"><figcaption>Agrupadas</figcaption></figure>
+          <figure><img src="img/f18_3.png" alt="Notificación expandida: revisa la celda A2, voltaje excesivo próximo" loading="lazy" width="540" height="1200"><figcaption>Expandida</figcaption></figure>
+          <figure><img src="img/f18_4.png" alt="Aviso emergente de VoltCast sobre la pantalla de inicio de Android" loading="lazy" width="540" height="1200"><figcaption>Aviso emergente</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="supervisor" aria-labelledby="h-sup">
+        <h2 id="h-sup">Funciones del Supervisor</h2>
+        <p class="role">Solo perfil Supervisor</p>
+        <h3>Aprobar solicitudes y administrar cuentas</h3>
+        <ol class="steps">
+          <li>Abre <span class="ui">Usuarios</span> en la barra inferior. Arriba verás cuántos usuarios hay, cuántos están activos y cuántos pendientes.</li>
+          <li>En <span class="ui">Solicitudes</span>, toca <span class="ui">Aprobar</span> o <span class="ui">Rechazar</span>. El solicitante recibe el aviso del resultado.</li>
+          <li>En <span class="ui">Equipo</span>, usa el lápiz para editar una cuenta o el ícono del ojo tachado para deshabilitarla. Una cuenta deshabilitada ya no puede iniciar sesión.</li>
+        </ol>
+        <h3>Definir el límite de voltaje</h3>
+        <ol class="steps">
+          <li>En el <span class="ui">Centro de control</span>, abre <span class="ui">Límite de voltaje</span>.</li>
+          <li>Escribe el voltaje máximo en voltios. Se aplica a todas las celdas.</li>
+          <li>Toca <span class="ui">Guardar límite</span>. Desde ese momento, las celdas con un pronóstico mayor se resaltan en Pronósticos y generan alertas.</li>
+        </ol>
+        <h3>Conectar Google Drive</h3>
+        <ol class="steps">
+          <li>En el <span class="ui">Centro de control</span>, abre <span class="ui">Google Drive</span> y toca <span class="ui">Conectar Google Drive</span>.</li>
+          <li>Elige la cuenta de la empresa, acepta los permisos y vuelve a VoltCast. La integración aparecerá como conectada.</li>
+        </ol>
+        <p>Una vez al día, VoltCast revisa la carpeta y toma los archivos nuevos. Cuando reúne 30 días de registros nuevos o más, actualiza el modelo por su cuenta.</p>
+        <div class="shots">
+          <figure><img src="img/f15_1.png" alt="Pantalla Usuarios con una solicitud pendiente y los botones Aprobar y Rechazar; la lista del equipo aparece difuminada" loading="lazy" width="540" height="1199"><figcaption>Usuarios</figcaption></figure>
+          <figure><img src="img/f17_4.png" alt="Pantalla Límite de voltaje con el valor 3,08 V y el botón Guardar límite" loading="lazy" width="540" height="1199"><figcaption>Límite de voltaje</figcaption></figure>
+          <figure><img src="img/f17_5.png" alt="Pantalla de integración con Google Drive y el botón Conectar Google Drive" loading="lazy" width="540" height="1199"><figcaption>Google Drive</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="problemas" aria-labelledby="h-prob">
+        <h2 id="h-prob">Problemas frecuentes</h2>
+        <details><summary>Mi solicitud de cuenta sigue pendiente</summary><p>El Supervisor debe aprobarla. Recibirás un aviso cuando lo haga; si tarda, contáctalo directamente.</p></details>
+        <details><summary>El código de verificación no funciona</summary><p>El código vence a los 15 minutos. Pide uno nuevo con Reenviar código y usa siempre el último que recibiste.</p></details>
+        <details><summary>No me deja subir un archivo</summary><p>Solo se aceptan archivos .xlsx, .xls y .csv con una columna de voltaje. Si el archivo no tiene encabezados reconocibles o no identifica las celdas, revisa su estructura y vuelve a subirlo.</p></details>
+        <details><summary>No veo pronósticos sin conexión</summary><p>Sin internet solo están disponibles los pronósticos que ya consultaste. Conéctate y abre la fecha que necesitas para tenerla disponible después.</p></details>
+        <details><summary>Me dice que la celda tiene componentes asignados</summary><p>Para deshabilitar una celda con ánodo o cátodo, elige la opción de liberar sus componentes. Quedarán libres en el inventario.</p></details>
+        <details><summary>No puedo generar el código de barras</summary><p>La celda necesita un ánodo y un cátodo asignados. Asígnalos desde Intercambiar componentes o desde la edición de la celda.</p></details>
+        <details><summary>Me aparece que se usará la última versión del modelo</summary><p>El modelo se está actualizando con datos nuevos. Mientras tanto, los pronósticos usan la versión anterior; no tienes que hacer nada.</p></details>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <p>VoltCast · Aplicación móvil con bibliotecas de Machine Learning para pronosticar variaciones de voltaje eléctrico en una industria química peruana.</p>
+  </footer>
+
+  <script>
+    // Al imprimir, abrir las preguntas frecuentes para que salgan en el PDF.
+    addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => { d.dataset.wasOpen = d.open; d.open = true; }));
+    addEventListener('afterprint', () => document.querySelectorAll('details').forEach(d => { d.open = d.dataset.wasOpen === 'true'; }));
+  </script>
+</body>
+</html>

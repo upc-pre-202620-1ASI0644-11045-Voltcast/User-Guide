@@ -1,6 +1,13 @@
-# VoltCast User Guide
+# VoltCast Site
 
-Guía de usuario de la aplicación móvil VoltCast, publicada con GitHub Pages.
+Sitio web de VoltCast, publicado en Firebase Hosting: https://voltcast-tp1-2026.web.app
 
-- `index.html`: guía completa por perfil (Ingeniero de Planta y Supervisor), imprimible como PDF desde el navegador.
-- `img/`: capturas de la aplicación en Android.
+- `index.html`: portada, con enlaces a la política de privacidad y a la guía de usuario.
+- `privacy.html`: política de privacidad (español / inglés).
+- `user-guide/`: guía de usuario por perfil (Ingeniero de Planta y Supervisor), imprimible como PDF desde el navegador.
+
+Publicar:
+
+```
+firebase deploy --only hosting
+```
